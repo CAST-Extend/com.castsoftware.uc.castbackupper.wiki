@@ -50,7 +50,7 @@ The following table gives the complete list of technical prerequisites to be met
 
 ## 3.2 Installation Instructions
 
-Extension can be downloaded from CAST Extend as extension package. In package folder, an "Application" folder is available: simply copy that folder in the installation place, and then launch CastBackupper.exe
+Extension can be downloaded from CAST Extend as extension package. Simply copy the content of package folder in any user-defined preferred installation path (i.e. C:\Program Files\CASTUtils\CastBackupper), and then launch CastBackupper.exe. OS might require to trust the application: the way to do it usually relies on the type of user, the OS Version and the domain security policies. Usually, locating applications in C:\Program Files subfolders might address all security issues.
 
 # 4.1 How to Use
 

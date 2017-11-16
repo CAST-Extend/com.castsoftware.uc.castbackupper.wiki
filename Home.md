@@ -122,12 +122,12 @@ Operations only on CSS2 DB server.
 
 # 7. Components Present in the Package
 
-(extension folder)\Application\CastBackupper.exe
-(extension folder)\Application\CastBackupper.exe.config
-(extension folder)\Application\dropschema.bat
-(extension folder)\Application\helpFile.htm
-(extension folder)\Application\listschema.bat
-(extension folder)\Application\helpFile_file  (Pictures for Help pages, styles, etc.)
+(extension folder)\CastBackupper.exe
+(extension folder)\CastBackupper.exe.config
+(extension folder)\dropschema.bat
+(extension folder)\listschema.bat
+(extension folder)\helpFile.htm
+(extension folder)\helpFile_file  (Pictures for Help pages, styles, etc.)
 
 # 8. Version of Documentation Used
 

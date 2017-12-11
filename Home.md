@@ -36,7 +36,7 @@ Only CSS2 database.
 
 ## 2.3 Recent Implementation
 
-Extension is currently used in customer's environment (LEONARDO, SOGEI) to help backup/restore.
+Extension is currently used in customer's environment to help backup/restore.
 
 # 3. Prerequisites & Installation
 

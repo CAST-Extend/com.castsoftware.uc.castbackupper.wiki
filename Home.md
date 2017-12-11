@@ -7,9 +7,9 @@ The utility offers functions to help backup and restore of CAST schemas, when CS
 
 The table below indicates the current version of the Extension and history of versions.
 
-- Version: 1.0.0
-- Date: 08/08/2017
-- Key Notes: First release
+- Version: 1.0.3
+- Date: 11/12/2017
+- Key Notes: Better restore without fake fails on dropping unexisting schemas.
 
 ## 1.2 Use Cases
 

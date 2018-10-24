@@ -7,13 +7,11 @@ The utility offers functions to help backup and restore of CAST schemas, when CS
 
 The table below indicates the current version of the Extension and history of versions.
 
-- Version: 1.0.4
-- Date: 14/06/2018
+- Version: 3.1.3.0
+- Date: 14/10/2018
 - Key Notes: 
-  Bug fixing (main: it was not possible to change default port changing field on form)
-  Included customization of backup extension.
-  Included debug mode and logging.
-  Improved execution log messaging.
+  Bug fixing 
+  Possibility to choose whether to drop existing schemas during restore
 
 ## 1.2 Use Cases
 

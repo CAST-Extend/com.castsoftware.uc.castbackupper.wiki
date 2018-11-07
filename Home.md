@@ -7,11 +7,12 @@ The utility offers functions to help backup and restore of CAST schemas, when CS
 
 The table below indicates the current version of the Extension and history of versions.
 
-- Version: 3.1.3.0
-- Date: 14/10/2018
+- Version: 3.2.4.0
+- Date: 7/11/2018
 - Key Notes: 
-  Bug fixing 
-  Possibility to choose whether to drop existing schemas during restore
+  Bug fixing.
+  Now scripts are not external files, but they are internally generated.
+  Added "RUN CLEANUP" operation.
 
 ## 1.2 Use Cases
 
@@ -26,15 +27,15 @@ Routine operation of backup and restore of CSS2 CAST schemas, especially when a 
 The following table gives the list of CAST AIP configurations where the Extension has been implemented:
 
 - CAST AIP Release: 7.3.0
-- Has previously worked: 8.2.4
-- In Version of Extension: 1.0.0
+- Has previously worked: 8.3.5
+- In Version of Extension: 3.1.1
 - .NET Framework 4.0
 
 ## 2.2 Other Technology Compatibility
 
 The Extension has been implemented in the following context:
 
-Only CSS2 database.
+Only CSS2/CSS3 database.
 
 ## 2.3 Recent Implementation
 
@@ -69,9 +70,18 @@ The way this list is interpreted depends also on the configuration of the switch
 -	If “Central” and/or “Local” and/or “Mngt” are selected, then for each result for each item list, then the corresponding suffix “_central”, “_local” and “_mngt” is applied. For instance:
 If text box contains app1,app2 and “Central” and “Local” are selected, then operation are made for these schemas:
 app1_central, app1_local, app2_central, app2_local
+
+-       The flag "Drop existing schemas before restore" lets the user choose whether to delete existing schemas before they are restored (if they exist) or not: this flag must be checked if the selected set of schema for the RESTORE operation contains schemas that already exist in the DB server, otherwise the application will return an error.
+
 Another use case is through “Select schemas…” button. It shows a selectable list of all available schemas: selecting some of them and accepting (button “OK”), then the text box is automatically filled with the selection.
  
 The text box “Argument template” shows the CSS command argument template that will be used for operation, and the argument template used for schema drop batch.
+
+**Main operation buttons**:
+**RUN BACKUP**:	Launches a backup on selection.
+**RUN RESTORE**:	Launches a restore on selection.
+**RUN CLEANUP**:	Launches a cleanup script (temporary tables, history tables, etc.) on selection.
+
 -	Settings tab
  
 It contains all settings to adapt the tool to the operational environment:

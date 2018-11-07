@@ -58,7 +58,8 @@ Extension can be downloaded from CAST Extend as extension package. Simply copy t
 # 4.1 How to Use
 
 Main screen is divided into two tabs:
--	Main tab
+
+### Main tab
  
 It contains main controls for operation. The field “Schema triplet names/regex list” contains a comma-separated list of schema information for backup/restore, which defines the set of schemas to be considered. Regular expressions (regex) can be used to define each list member, for multiple selections. The only limitation is the use of comma characters, which is used as list separator and not included in the regex. Nevertheless, a wildcard character “%” can be used to simplify regex. For instance:
 -	my%schema_local 			is interpreted as my(any sequence of chars)schema_local
@@ -78,11 +79,11 @@ Another use case is through “Select schemas…” button. It shows a selectabl
 The text box “Argument template” shows the CSS command argument template that will be used for operation, and the argument template used for schema drop batch.
 
 **Main operation buttons**:
-**RUN BACKUP**:	Launches a backup on selection.
-**RUN RESTORE**:	Launches a restore on selection.
-**RUN CLEANUP**:	Launches a cleanup script (temporary tables, history tables, etc.) on selection.
+* **RUN BACKUP**:	Launches a backup on selection.
+* **RUN RESTORE**:	Launches a restore on selection.
+* **RUN CLEANUP**:	Launches a cleanup script (temporary tables, history tables, etc.) on selection.
 
--	Settings tab
+### Settings tab
  
 It contains all settings to adapt the tool to the operational environment:
 -	“Backup Command”: The full path for CSSBackup.exe file.

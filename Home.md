@@ -71,7 +71,7 @@ The way this list is interpreted depends also on the configuration of the switch
 If text box contains app1,app2 and “Central” and “Local” are selected, then operation are made for these schemas:
 app1_central, app1_local, app2_central, app2_local
 
--       The flag "Drop existing schemas before restore" lets the user choose whether to delete existing schemas before they are restored (if they exist) or not: this flag must be checked if the selected set of schema for the RESTORE operation contains schemas that already exist in the DB server, otherwise the application will return an error.
+The flag "Drop existing schemas before restore" lets the user choose whether to delete existing schemas before they are restored (if they exist) or not: this flag must be checked if the selected set of schema for the RESTORE operation contains schemas that already exist in the DB server, otherwise the application will return an error.
 
 Another use case is through “Select schemas…” button. It shows a selectable list of all available schemas: selecting some of them and accepting (button “OK”), then the text box is automatically filled with the selection.
  
